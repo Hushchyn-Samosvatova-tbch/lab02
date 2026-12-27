@@ -60,17 +60,13 @@ npx hardhat run scripts/seed.ts --network sepolia
 npx hardhat run scripts/scenario.ts --network sepolia   # ~2-4 хв: чекає дедлайн у реальному часі
 ```
 
-Для демо в публічній мережі сценарій виставляє `graceHours = 0` (час не перемотати), тож затримка в 30 секунд
-округлюється до години й штрафується. Гаманці замовника, перевізника й отримувача створюються автоматично й
-фінансуються розгортальником (ключі в `offchain-store/demo-actors.json`, файл поза git).
 
 ## Адреси в Sepolia
 
 | Контракт | Адреса |
 |---|---|
-| EscrowVault | _заповнити після розгортання_ |
-| TrustRegistry | _заповнити після розгортання_ |
-| OrderManager | _заповнити після розгортання_ |
+| EscrowVault | 0x5737Da46C3C381a002e57906b90eaCA417435659 |
+| TrustRegistry | 0x6a1279965a2c83e7e3E675b58De95742f2Bc8676 |
+| OrderManager | 0xe5b36f244ac558B0715FA5370240736846E02E0C |
 
-Якщо TypeScript скаржиться на імпорти з розширенням `.ts`, додайте до `tsconfig.json`
-`"allowImportingTsExtensions": true` і `"noEmit": true`.
+
